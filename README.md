@@ -1,70 +1,111 @@
-# Geospatial Analytics and Demand Modeling for Data-Driven Retail Expansion
+# Geospatial Retail Expansion Analysis - Task 2
 
 ## Project Overview
 
-This project focuses on preparing a retail dataset for geospatial analytics and demand modeling. The objective is to identify data quality issues, clean and transform the data, and create an analysis-ready dataset that can support strategic retail expansion decisions.
+This project focuses on **Exploratory Data Analysis (EDA) and Business Intelligence** for retail expansion using geospatial and business-related data.
 
-## Objectives
+The objective is to identify high-potential locations for retail expansion by analyzing revenue, orders, footfall, competition, and demographic factors.
 
-* Perform data profiling and quality assessment
-* Identify and handle missing values
-* Detect and remove duplicate records
-* Standardize and transform data fields
-* Perform feature engineering
-* Generate a clean dataset for further analytics
+---
+
+## Dataset Information
+
+The dataset contains **200 records** and **15 columns**.
+
+### Key Features:
+
+* Store_ID
+* City
+* State
+* Latitude
+* Longitude
+* Date
+* Category
+* Store_Type
+* Population
+* Footfall
+* Orders
+* Revenue
+* Competitor_Count
+* Avg_Income
+* Expansion_Score
+
+---
+
+## Tasks Performed
+
+### 1. Data Cleaning
+
+* Checked missing values
+* Identified duplicate rows
+* Prepared cleaned dataset
+
+### 2. Exploratory Data Analysis (EDA)
+
+Performed:
+
+* Revenue Distribution Analysis
+* Orders Distribution Analysis
+* Store Type Analysis
+* Category Analysis
+
+### 3. SQL Business Intelligence
+
+Created SQL queries to answer:
+
+* Top cities by revenue
+* Average footfall by store type
+* Expansion opportunities
+* Category-wise order analysis
+* Competitor impact on revenue
+
+### 4. Multivariate Analysis
+
+Generated correlation heatmap to study relationships between variables.
+
+### 5. Dashboard Mockup
+
+Built a static dashboard in Excel combining all charts and KPIs.
+
+---
 
 ## Tools Used
 
 * Python
 * Pandas
-* VS Code
-* Microsoft Excel
+* Matplotlib
+* Seaborn
+* SQL
+* Excel
 * GitHub
 
-## Dataset Details
+---
 
-Initial Dataset:
+## Project Structure
 
-* 200 records
-* 15 columns
+* dataset/
+* screenshots/
+* dashboard/
+* report/
+* eda_analysis.py
+* business_queries.sql
+* README.md
 
-Issues Identified:
+---
 
-* Missing values in Latitude, Longitude, Category, Footfall, and Revenue
-* 20 duplicate records
+## Key Insights
 
-## Data Cleaning Process
+* Urban stores show higher demand.
+* Revenue and orders are positively correlated.
+* Expansion score helps identify promising new locations.
+* Competitor density affects store performance.
 
-* Replaced missing numerical values using median imputation
-* Replaced missing categorical values with "Unknown"
-* Removed duplicate records
-* Converted date fields to proper datetime format
+---
 
-## Feature Engineering
+## Author
 
-Created additional features:
+Hansika Reddy
+B.Tech CSE (Data Science)
 
-* Revenue_Per_Order
-* Year
-* Month
 
-## Final Output
 
-Cleaned Dataset:
-
-* 180 records
-* 18 columns
-* No missing values
-* No duplicate records
-
-## Project Files
-
-* retail_raw.csv
-* cleaned_dataset.csv
-* data_cleaning.py
-* data_dictionary.xlsx
-* final_report.docx
-
-## Conclusion
-
-The dataset was successfully transformed into an analysis-ready format suitable for geospatial analysis, demand forecasting, business intelligence, and retail expansion planning.
