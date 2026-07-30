@@ -41,3 +41,25 @@ sns.heatmap(numeric_df.corr(), annot=True)
 plt.title("Correlation Heatmap")
 plt.savefig("screenshots/correlation_heatmap.png")
 plt.show()
+# KPI Calculations
+total_revenue = df['Revenue'].sum()
+average_revenue = df['Revenue'].mean()
+total_stores = df['Store_ID'].nunique()
+average_orders = df['Orders'].mean()
+print("\nTotal Revenue:", total_revenue)
+print("Average Revenue:", average_revenue)
+print("Total Stores:", total_stores)
+print("Average Orders:", average_orders)
+high_demand = df[df['Revenue'] > average_revenue]
+low_demand = df[df['Revenue'] <= average_revenue]
+print("\nHigh Demand Locations:", len(high_demand))
+print("Low Demand Locations:", len(low_demand))
+competitor_density = df.groupby('State')['Competitor_Count'].mean()
+print("\nCompetitor Density by State:")
+print(competitor_density)
+top_expansion = df.sort_values(
+    by='Expansion_Score',
+    ascending=False
+).head(10)
+print("\nTop 10 Expansion Locations:")
+print(top_expansion[['City', 'State', 'Expansion_Score']])
